@@ -22,8 +22,7 @@ Welcome to the Appliance-Care wiki!
 * Frontend 
     - Handles user input and displays data 
     - Firebase Auth 
-      
-      `Future <bool> sign_in(FirebaseAuth auth,String email, String password) async
+      ` Future <bool> sign_in(FirebaseAuth auth,String email, String password) async
 {
   //Check if the email and password are empty
   if(email.isEmpty || password.isEmpty)
@@ -46,7 +45,8 @@ Welcome to the Appliance-Care wiki!
   catch(e)
   {
     return false;
-  }`
+  } `
+      
     - Sends HTTP request to the backend 
     - Google Gemini Intergrations 
 
