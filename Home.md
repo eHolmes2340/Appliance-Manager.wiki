@@ -24,14 +24,32 @@ Welcome to the Appliance-Care wiki!
     - Firebase Auth: 
       <pre> ```dart Future<bool> sign_in(FirebaseAuth auth, String email, String password) async { // Check if the email and password are empty if (email.isEmpty || password.isEmpty) { return false; } try { // ignore: unnecessary_null_comparison if (await auth.signInWithEmailAndPassword(email: email, password: password) == null) { return false; } else { return true; } } catch (e) { return false; } } ``` </pre>
      - Account Creation 
-        <pre ```dart Future<User> createUser(String email,String password) async
+        <pre> ```dart Future<User> createUser(String email,String password) async
 {
  UserCredential userCredential=await FirebaseAuth.instance.createUserWithEmailAndPassword(email: email, password: password);
     User? user= userCredential.user;
   return Future.value(user);
 } ``` </pre>
 
-    -
+    - Load Dashboard
+        <pre> ```dart Future<void> _loadDashboardInfo() async {
+
+    setState(() {
+      isLoadingUser = true; // Show loading indicator
+    });
+    await _loadUserInfo(); // Get user info
+
+    if (userInfo != null) {
+      applianceList = await dashboardAppliance(userInfo!.id);
+      recallList = await dashboardRecalls();
+      await _loadNotifications(); // Load notifications
+    }
+
+    //Notification
+    //ksetupFirebaseMessaging(); 
+
+    setState(() {}); // Refresh UI after loading
+  } ```</pre> 
       
     - Sends HTTP request to the backend 
     - Google Gemini Intergrations 
