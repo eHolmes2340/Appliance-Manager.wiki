@@ -7,12 +7,16 @@ Welcome to the Appliance-Care wiki!
 * Technology Stack: 
    - Frontend: Flutter (Dart) 
    - Backend: Express.js (Node.js) 
-   -  Database: MySQL (Cloud SQL) 
+   - Database: MySQL (Cloud SQL) 
    - Storage: Firebase Storage (for Images) 
    - Notifications:  Firebase Cloud Messaging, Flutter local notification 
+   - Authentication: Firebase Auth
 
 2. Fold Structure 
 <img width="229" alt="Screenshot 2025-04-03 at 8 31 20 PM" src="https://github.com/user-attachments/assets/94b4bf24-52d3-46bb-8d7b-1fca46ed414b" />
 
 3. API Intergration 
+   - Backend: 
+         - The backend will reeive a Get 
+
 
