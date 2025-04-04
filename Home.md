@@ -17,9 +17,40 @@ Welcome to the Appliance-Care wiki!
 
 
 3. API Intergration 
+
  
 * Frontend 
-          - dsf
+    - Handles user input and displays data 
+    - Firebase Auth 
+      ` 
+      Future <bool> sign_in(FirebaseAuth auth,String email, String password) async
+{
+  //Check if the email and password are empty
+  if(email.isEmpty || password.isEmpty)
+  {
+    return false;
+  }
+
+  try
+  {
+    // ignore: unnecessary_null_comparison
+    if(await auth.signInWithEmailAndPassword(email: email, password: password)==null)
+    {
+      return false;
+    }
+    else
+    {
+      return true;
+    }
+  }
+  catch(e)
+  {
+    return false;
+  }
+
+       `
+    - Sends HTTP request to the backend 
+    - Google Gemini Intergrations 
 
 * Backend 
 
