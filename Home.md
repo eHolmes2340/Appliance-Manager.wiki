@@ -21,31 +21,8 @@ Welcome to the Appliance-Care wiki!
  
 * Frontend 
     - Handles user input and displays data 
-    - Firebase Auth 
-      ` Future <bool> sign_in(FirebaseAuth auth,String email, String password) async
-{
-  //Check if the email and password are empty
-  if(email.isEmpty || password.isEmpty)
-  {
-    return false;
-  }
-
-  try
-  {
-    // ignore: unnecessary_null_comparison
-    if(await auth.signInWithEmailAndPassword(email: email, password: password)==null)
-    {
-      return false;
-    }
-    else
-    {
-      return true;
-    }
-  }
-  catch(e)
-  {
-    return false;
-  } `
+    - Firebase Auth: 
+      <pre> ```dart Future<bool> sign_in(FirebaseAuth auth, String email, String password) async { // Check if the email and password are empty if (email.isEmpty || password.isEmpty) { return false; } try { // ignore: unnecessary_null_comparison if (await auth.signInWithEmailAndPassword(email: email, password: password) == null) { return false; } else { return true; } } catch (e) { return false; } } ``` </pre>
       
     - Sends HTTP request to the backend 
     - Google Gemini Intergrations 
