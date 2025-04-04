@@ -1,5 +1,7 @@
 Welcome to the Appliance-Care wiki!
 
+![AppIconSetSite](https://github.com/user-attachments/assets/6ec8ed6c-dc17-4080-b434-caef537f0da8)
+
 1. Overview 
 
 * App Name: Appliance Care
@@ -32,7 +34,7 @@ Welcome to the Appliance-Care wiki!
 } ``` </pre>
 
     - Load Dashboard
-        <pre> ```dart Future<void> _loadDashboardInfo() async {
+          <pre> ```dart Future<void> _loadDashboardInfo() async {
 
     setState(() {
       isLoadingUser = true; // Show loading indicator
