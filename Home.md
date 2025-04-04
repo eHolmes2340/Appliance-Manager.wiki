@@ -23,13 +23,15 @@ Welcome to the Appliance-Care wiki!
     - Handles user input and displays data 
     - Firebase Auth: 
       <pre> ```dart Future<bool> sign_in(FirebaseAuth auth, String email, String password) async { // Check if the email and password are empty if (email.isEmpty || password.isEmpty) { return false; } try { // ignore: unnecessary_null_comparison if (await auth.signInWithEmailAndPassword(email: email, password: password) == null) { return false; } else { return true; } } catch (e) { return false; } } ``` </pre>
-      - Account Creation 
+     - Account Creation 
         <pre ```dart Future<User> createUser(String email,String password) async
 {
  UserCredential userCredential=await FirebaseAuth.instance.createUserWithEmailAndPassword(email: email, password: password);
     User? user= userCredential.user;
   return Future.value(user);
 } ``` </pre>
+
+    -
       
     - Sends HTTP request to the backend 
     - Google Gemini Intergrations 
